@@ -25,6 +25,6 @@ We're not exactly sure what `jq` stands for, but we're assuming it means *JSON q
 
 The [first prototype](https://github.com/jq-shell/python-jqsh) of `jqsh` was implemented in [Python](https://www.python.org/) 3, which was easiest for us. The language has significant disadvantages such as the [GIL](https://en.wikipedia.org/wiki/Global_Interpreter_Lock) and runtime dependencies, so we are now starting an implementation in [Rust](http://www.rust-lang.org/), which if all goes well will be *the* `jqsh` implementation.
 
-# IRC
+# Getting Help
 
-Our main way of communicating is the IRC channel [#jqsh](irc://chat.freenode.net/#jqsh) on Freenode.
+Our main way of communicating is the Slack channel #jqsh on [functionalprogramming.slack.com](http://fpchat.com/). There is also the IRC channel [#jqsh](irc://chat.freenode.net/#jqsh) on Freenode.
